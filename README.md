@@ -22,17 +22,17 @@
 
 ```typescript
 const arnav431: Developer = {
-  name:      "Arnav Khajuria",
-  role:      "Frontend or full-stack engineer",
-  location:  "Jammu",
+  name: "Arnav Khajuria",
+  role: "Frontend or full-stack engineer",
+  location: "Jammu",
   currently: "building in public",
-  stack:     ["HTML", "Python", "Jupyter Notebook", "CSS", "JavaScript", "C"],
-  mantra:    "Make useful things, then make them delightful 🚀",
+  stack: ["HTML", "Python", "Jupyter Notebook", "CSS", "JavaScript", "C"],
+  mantra: "Make useful things, then make them delightful 🚀",
 };
 ```
 
 > Frontend or full-stack engineer
-> 
+>
 > **Collaborations welcome when they are meaningful 🤝**
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arnav431&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
@@ -142,10 +142,10 @@ A featured build from this profile.
 
 ## 🏆 Beyond the Code
 
-* 🧠 **Profile signal:** 290 contributions in the last year
-* 🚀 **Builder energy:** 14 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
+- 🧠 **Profile signal:** 290 contributions in the last year
+- 🚀 **Builder energy:** 14 public repositories
+- ⭐ **Community signal:** 0 stars across featured work
+- 🗣️ **Open to:** interesting collaborations and useful products
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arnav431&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
@@ -159,6 +159,18 @@ I build useful software and enjoy turning ambitious ideas into working products.
 
 <br/><br/>
 
-***⭐ From [Arnav Khajuria](https://github.com/arnav431) · built with code, AI & a little chaos 😈***
+**_⭐ From [Arnav Khajuria](https://github.com/arnav431) · built with code, AI & a little chaos 😈_**
 
 </div>
+
+<picture>
+
+<source media="(prefers-color-scheme: light)"
+srcset="https://www.gitskins.com/api/section/map-graph?
+username=arnav431&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F107800933%3Fu%3D91
+61f86dffc2db955105cca308065a7c3253c3b0%26v%3D4&mode=light&v=2026-11-11" />
+<img src="https://www.gitskins.com/api/section/map-graph?
+username=arnav431&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F107800933%3Fu%3D91
+61f86dffc2db955105cca308065a7c3253c3b0%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A
+map of Arnav Khajuria's projects" />
+</picture>
